@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 1,568 contributions in the last year, 8 PRs, 4 issues, 38 stars, 13 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 1,570 contributions in the last year, 8 PRs, 4 issues, 38 stars, 13 repos"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 74%, TypeScript 17%, SCSS 3%, CSS 2%, C++ 2%, Astro 1%, Other 1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,568 contributions in the last year. Longest streak 12 days (Nov 29 - Dec 10). Current streak 0 days"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,570 contributions in the last year. Longest streak 12 days (Nov 29 - Dec 10). Current streak 1 days"></picture>
 </p>
 
 <p align="center">
