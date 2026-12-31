@@ -5,20 +5,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: Building the next thing (now); InviteCount is the best bot to manage your server invites (Nov 2026); Sub-Compare: Track, compare and optimize all your digital subscriptions (Jun 2026); dirstat: Lightning-fast directory analyzer (Dec 2025); CosmicStack: Stack cosmique pour des sites stellaires (Oct 2025); init: joined GitHub (Oct 2019)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: Building the next thing (now); contabo-status-bot: Announces on Discord the Contabo maintenances and outages that affect your server, and only those (Dec 2026); InviteCount is the best bot to manage your server invites (Nov 2026); Sub-Compare: Track, compare and optimize all your digital subscriptions (Jun 2026); dirstat: Lightning-fast directory analyzer (Dec 2025); init: joined GitHub (Oct 2019)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, TypeScript, C++, Astro, Python, Vue, Node.js, discord.js, Actions, React, Tailwind, MongoDB, discord.py, Docker, Vite, Vitest"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, TypeScript, Rust, C++, Astro, Python, Vue, Node.js, Actions, discord.js, Docker, React, Tailwind, MongoDB, discord.py, Vite"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 1,827 contributions in the last year, 8 PRs, 4 issues, 38 stars, 13 repos"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 74%, TypeScript 17%, SCSS 3%, CSS 2%, C++ 2%, Astro 1%, Other 1%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 1,879 contributions in the last year, 8 PRs, 4 issues, 39 stars, 14 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 72%, TypeScript 16%, Rust 3%, SCSS 3%, CSS 2%, C++ 2%, Other 2%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,827 contributions in the last year. Longest streak 12 days (Nov 29 - Dec 10). Current streak 0 days"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,879 contributions in the last year. Longest streak 12 days (Nov 29 - Dec 10). Current streak 2 days"></picture>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/ThisDudeBoy/Sub-Compare"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Sub-Compare: Track, compare and optimize all your digital subscriptions. Modern dashboard, renewal alerts, savings simulator and 12-month forecast. Built with React 18, TypeScript, Vite, Tailwind and Recharts. TypeScript"></picture></a>
-  <a href="https://github.com/ThisDudeBoy/CosmicStack"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="CosmicStack: Stack cosmique pour des sites stellaires - Template Astro avec Vue, React, Tailwind CSS et Sanity CMS Astro"></picture></a>
+  <a href="https://github.com/ThisDudeBoy/contabo-status-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="contabo-status-bot: Announces on Discord the Contabo maintenances and outages that affect your server, and only those Rust"></picture></a>
 </p>
 
 <p align="center">
